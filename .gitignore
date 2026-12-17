@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+*.log
+*.json
+*.jsonl
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.pem
+*.key
+node_modules/
