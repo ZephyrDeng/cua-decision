@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 480" width="1400" height="480" role="img" aria-labelledby="title desc">
+  <title id="title">cua-decision · macOS window automation</title>
+  <desc id="desc">Pi plans the task. Jev and Gemini Decision help Cua Driver select Show totals in a Reports window.</desc>
+  <rect width="1400" height="480" rx="20" fill="#f5f5ed"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" fill="#252a23">
+    <text x="64" y="75" font-size="22" letter-spacing="3">PI × CUA DRIVER</text>
+    <text x="58" y="222" font-size="96" font-weight="700" letter-spacing="-6">CUA-DECISION</text>
+    <text x="64" y="284" font-size="27" letter-spacing="3" fill="#416e40">macOS WINDOW AUTOMATION</text>
+    <text x="64" y="409" font-size="24" fill="#596552">JEV 1.16 + GEMINI DECISION 2</text>
+    <g fill="none" stroke="#ed784c" stroke-width="6" stroke-linecap="round">
+      <path d="M755 190h49m-78 29h71m-48 29h44"/>
+    </g>
+    <g transform="translate(831 87) rotate(-4 250 150)">
+      <rect x="7" y="11" width="500" height="304" rx="17" fill="#dbe1d1"/>
+      <rect width="500" height="304" rx="17" fill="#fff" stroke="#263c2a" stroke-width="3"/>
+      <path d="M2 49h153v253H18q-16 0-16-16Z" fill="#f0f3e9"/>
+      <path d="M155 49v254" stroke="#ced8c8" stroke-width="2"/>
+      <path d="M1 48H499" stroke="#263c2a" stroke-width="2"/>
+      <circle cx="24" cy="24" r="6" fill="#ed784c"/><circle cx="46" cy="24" r="6" fill="#e2bd6b"/><circle cx="68" cy="24" r="6" fill="#79a671"/>
+      <text x="253" y="31" font-size="19" text-anchor="middle" fill="#51614c">Reports</text>
+      <rect x="14" y="76" width="127" height="39" rx="7" fill="#d5e4ca"/>
+      <g fill="none" stroke="#416e40" stroke-width="3" stroke-linecap="round"><path d="M29 102v-7m7 7V89m7 13V86"/></g>
+      <text x="55" y="102" font-size="17" font-weight="bold" fill="#305035">Reports</text>
+      <path d="M26 141h99m-99 27h69m-69 27h86" stroke="#ccd6c2" stroke-linecap="round" stroke-width="7"/>
+      <g stroke="#e3e9df" stroke-width="2"><path d="M186 90h278m-278 39h278m-278 39h278"/></g>
+      <g fill="#a1bb94">
+        <rect x="195" y="143" width="29" height="44" rx="4"/><rect x="241" y="120" width="29" height="67" rx="4"/>
+        <rect x="287" y="136" width="29" height="51" rx="4"/><rect x="333" y="98" width="29" height="89" rx="4"/>
+        <rect x="379" y="110" width="29" height="77" rx="4"/><rect x="425" y="74" width="29" height="113" rx="4" fill="#4b7948"/>
+      </g>
+      <rect x="185" y="215" width="279" height="56" rx="9" fill="#edf4df" stroke="#4b7948" stroke-width="3"/>
+      <text x="321" y="251" font-size="23" font-weight="bold" text-anchor="middle" fill="#305035">Show totals</text>
+      <path d="m409 244 15 56 11-18 14 18 9-7-14-18 21-3Z" fill="#ed784c" stroke="#983e20" stroke-linejoin="round" stroke-width="2.5"/>
+    </g>
+  </g>
+</svg>
